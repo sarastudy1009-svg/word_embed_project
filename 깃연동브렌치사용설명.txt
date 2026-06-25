@@ -32,7 +32,9 @@ git branch
 *main 확인
 
 main 브렌치로 푸시함
-git add .
-git commit -m "Initial Commit"
+git init
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/sarastudy1009-svg/word_embed_project.git
 git push -u origin main
 
